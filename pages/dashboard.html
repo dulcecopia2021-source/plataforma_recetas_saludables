@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="header">
+
+        <div class="usuario-info">
+
+    <div>
+
+        <span>Bienvenido de vuelta</span>
+
+        <h1>Hola, Yeny 👋</h1>
+
+    </div>
+
+    <div class="acciones-header">
+
+        <a href="notificaciones.html" class="campana">
+
+            🔔
+
+            <span class="badge">3</span>
+
+        </a>
+
+        <div class="avatar-inicial">
+
+            YM
+
+        </div>
+
+    </div>
+
+</div>
+
+        <div class="buscador">
+
+            <input
+                type="text"
+                placeholder="🔍 Buscar recetas saludables...">
+
+        </div>
+
+    </div>
+
+    <!-- CATEGORÍAS -->
+<div class="categorias">
+
+    <button class="btn-categoria activo"
+        onclick="filtrarRecetas('todas')">
+        Todas
+    </button>
+
+    <button class="btn-categoria"
+        onclick="filtrarRecetas('desayuno')">
+        Desayuno
+    </button>
+
+    <button class="btn-categoria"
+        onclick="filtrarRecetas('almuerzo')">
+        Almuerzo
+    </button>
+
+    <button class="btn-categoria"
+        onclick="filtrarRecetas('cena')">
+        Cena
+    </button>
+
+    <button class="btn-categoria"
+        onclick="filtrarRecetas('snack')">
+        Snack
+    </button>
+
+</div>
+
+    <!-- ESTADÍSTICAS -->
+
+    <section class="estadisticas">
+
+        <div class="card-estadistica">
+
+            <h4>Recetas Disponibles</h4>
+
+            <h2 id="contador-recetas">6</h2>
+
+        </div>
+
+    </section>
+
+    <!-- RECETAS -->
+     <!-- RECETAS 1 -->
+
+    <section class="recetas">
+
+        <h2>Recetas Recomendadas</h2>
+
+        <a href="detalle_receta.html" class="link-receta">
+    <div class="receta-card" data-categoria="almuerzo">
+
+        <img src="../img/receta1.jpg" alt="Receta 1">
+
+        <div class="contenido">
+            <h3>Bowl de Quinua y Vegetales</h3>
+            <p>⏱ 25 min • 🔥 380 cal</p>
+
+            <div class="tags">
+                <span>Vegetariano</span>
+                <span>Sin Gluten</span>
+            </div>
+        </div>
+
+    </div>
+</a>
+
+        <!-- RECETAS 2 -->
+<a href="detalle_receta.html" class="link-receta">
+
+    <div class="receta-card" data-categoria="cena">
+
+        <img src="../img/receta2.jpg" alt="Receta 2">
+
+        <div class="contenido">
+
+            <h3>Salmón a la Parrilla con Vegetales</h3>
+
+            <p>⏱ 30 min • 🔥 420 cal</p>
+
+            <div class="tags">
+                <span>Alto en proteína</span>
+                <span>Omega 3</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</a>
+
+        </div>
+</a>
+        <!-- RECETAS 3 -->
+<!-- RECETA 3 -->
+<a href="detalle_receta.html" class="link-receta">
+
+    <div class="receta-card" data-categoria="desayuno">
+
+        <img src="../img/receta3.jpg" alt="Receta 3">
+
+        <div class="contenido">
+
+            <h3>Tostadas de Aguacate</h3>
+
+            <p>⏱ 10 min • 🔥 290 cal</p>
+
+            <div class="tags">
+                <span>Vegetariano</span>
+                <span>Grasas Saludables</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</a>
+
+<!-- RECETA 4 -->
+<a href="detalle_receta.html" class="link-receta">
+
+    <div class="receta-card" data-categoria="almuerzo">
+
+        <img src="../img/receta4.jpg" alt="Ensalada Súper Verde">
+
+        <div class="contenido">
+
+            <h3>Ensalada Súper Verde</h3>
+
+            <p>⏱ 15 min • 🔥 280 cal</p>
+
+            <div class="tags">
+                <span>Vegetariano</span>
+                <span>Vegano</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</a>
+
+<!-- RECETA 5 -->
+<a href="detalle_receta.html" class="link-receta">
+
+    <div class="receta-card" data-categoria="desayuno">
+
+        <img src="../img/receta5.jpg" alt="Bowl de Smoothie con Frutas">
+
+        <div class="contenido">
+
+            <h3>Bowl de Smoothie con Frutas</h3>
+
+            <p>⏱ 10 min • 🔥 320 cal</p>
+
+            <div class="tags">
+                <span>Desayuno</span>
+                <span>Saludable</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</a>
+
+<!-- RECETA 6 -->
+<a href="detalle_receta.html" class="link-receta">
+
+    <div class="receta-card" data-categoria="cena">
+
+        <img src="../img/receta6.jpg" alt="Pollo Salteado Asiático">
+
+        <div class="contenido">
+
+            <h3>Pollo Salteado Asiático</h3>
+
+            <p>⏱ 20 min • 🔥 350 cal</p>
+
+            <div class="tags">
+                <span>Alto en proteína</span>
+                <span>Bajo en carbos</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</a>
+
+    </section>
+
+    <!-- MENÚ INFERIOR -->
+
+    <nav class="bottom-nav">
+
+        <a href="dashboard.html" class="activo">
+            🏠
+            <span>Inicio</span>
+        </a>
+
+        <a href="compras.html">
+            🛒
+            <span>Compras</span>
+        </a>
+
+        <a href="recetas.html" class="crear">
+            ➕
+        </a>
+
+        <a href="planificador.html">
+            📅
+            <span>Planificar</span>
+        </a>
+
+        <a href="perfil.html">
+            👤
+            <span>Perfil</span>
+        </a>
+
+   </nav>
+
+<script>
+
+function filtrarRecetas(categoria){
+
+    const recetas = document.querySelectorAll('.receta-card');
+    const contador = document.getElementById('contador-recetas');
+
+    let visibles = 0;
+
+    recetas.forEach(receta => {
+
+        if(categoria === 'todas'){
+
+            receta.style.display = 'block';
+            visibles++;
+
+        }else{
+
+            if(receta.dataset.categoria === categoria){
+
+                receta.style.display = 'block';
+                visibles++;
+
+            }else{
+
+                receta.style.display = 'none';
+
+            }
+        }
+
+    });
+
+    contador.textContent = visibles;
+
+}
+
+</script>
+
+</body>
+</html>

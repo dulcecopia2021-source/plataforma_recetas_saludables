@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bowl de Quinua y Vegetales</title>
+
+    <link rel="stylesheet" href="../css/detalle_receta.css">
+</head>
+
+<body>
+
+    <div class="detalle-receta">
+
+        <!-- Imagen principal -->
+        <div class="hero">
+
+            <a href="dashboard.html" class="btn-volver">←</a>
+
+            <img src="../img/receta1.jpg" alt="Bowl de Quinua y Vegetales">
+
+            <div class="overlay">
+
+                <h1>Bowl de Quinua y Vegetales</h1>
+
+                <div class="tags">
+                    <span>Vegetariano</span>
+                    <span>Sin Gluten</span>
+                    <span>Alto en proteína</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="estadisticas">
+
+            <div class="stat">
+                <div class="icono">🕒</div>
+                <h3>25 min</h3>
+                <p>Tiempo</p>
+            </div>
+
+            <div class="stat">
+                <div class="icono">👥</div>
+                <h3>2 personas</h3>
+                <p>Porciones</p>
+            </div>
+
+            <div class="stat">
+                <div class="icono">🔥</div>
+                <h3>380 cal</h3>
+                <p>Calorías</p>
+            </div>
+
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+
+            <button class="tab activo"
+                onclick="mostrarTab('ingredientes', this)">
+                Ingredientes
+            </button>
+
+            <button class="tab"
+                onclick="mostrarTab('pasos', this)">
+                Pasos
+            </button>
+
+            <button class="tab"
+                onclick="mostrarTab('nutricion', this)">
+                Nutrición
+            </button>
+
+            <button class="tab"
+                onclick="mostrarTab('resenas', this)">
+                Reseñas
+            </button>
+
+        </div>
+
+        <!-- INGREDIENTES -->
+        <div id="ingredientes" class="contenido-tab">
+
+            <div class="ingredientes">
+
+                <div class="ingrediente">
+                    <span>Quinua</span>
+                    <span>1 taza</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Aguacate</span>
+                    <span>1 unidad</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Tomates cherry</span>
+                    <span>200 g</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Espinaca fresca</span>
+                    <span>2 tazas</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Garbanzos cocidos</span>
+                    <span>1 taza</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Limón</span>
+                    <span>1 unidad</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Aceite de oliva</span>
+                    <span>2 cdas</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Sal y pimienta</span>
+                    <span>Al gusto</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- PASOS -->
+        <div id="pasos" class="contenido-tab oculto">
+
+            <div class="pasos">
+
+                <div class="paso">
+                    <span class="numero">1</span>
+                    <p>Enjuagar la quinua bajo agua fría. Cocinar en 2 tazas de agua con una pizca de sal durante 15 minutos.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">2</span>
+                    <p>Mientras la quinua cocina, lavar y cortar los tomates cherry por la mitad.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">3</span>
+                    <p>Cortar el aguacate en cubos y rociar con jugo de limón para evitar que se oxide.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">4</span>
+                    <p>En un bowl grande, mezclar la espinaca fresca lavada.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">5</span>
+                    <p>Una vez lista la quinua, dejarla enfriar ligeramente y agregarla al bowl.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">6</span>
+                    <p>Añadir los garbanzos, tomates, aguacate y espinaca.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">7</span>
+                    <p>Aliñar con aceite de oliva, jugo de limón, sal y pimienta.</p>
+                </div>
+
+                <div class="paso">
+                    <span class="numero">8</span>
+                    <p>Mezclar bien y servir inmediatamente. ¡Disfruta tu bowl nutritivo!</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- NUTRICIÓN -->
+        <div id="nutricion" class="contenido-tab oculto">
+
+            <div class="ingredientes">
+
+                <div class="ingrediente">
+                    <span>Calorías</span>
+                    <span>380 kcal</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Proteínas</span>
+                    <span>14 g</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Carbohidratos</span>
+                    <span>42 g</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Grasas saludables</span>
+                    <span>16 g</span>
+                </div>
+
+                <div class="ingrediente">
+                    <span>Fibra</span>
+                    <span>10 g</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RESEÑAS -->
+        <div id="resenas" class="contenido-tab oculto">
+
+            <div class="ingredientes">
+
+                <div class="ingrediente">
+                    ⭐⭐⭐⭐⭐ Excelente receta, fácil de preparar y muy nutritiva.
+                </div>
+
+                <div class="ingrediente">
+                    ⭐⭐⭐⭐⭐ Perfecta para un almuerzo saludable.
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Botón -->
+      <!-- Botón -->
+<div class="acciones">
+    <a href="compras.html" class="btn-compras">
+        🛒 Agregar a Lista de Compras
+    </a>
+</div>
+
+</div> 
+
+    <script>
+
+        function mostrarTab(id, boton) {
+
+            document.querySelectorAll('.contenido-tab')
+                .forEach(tab => {
+                    tab.style.display = 'none';
+                });
+
+            document.getElementById(id).style.display = 'block';
+
+            document.querySelectorAll('.tab')
+                .forEach(btn => {
+                    btn.classList.remove('activo');
+                });
+
+            boton.classList.add('activo');
+        }
+
+    </script>
+
+</body>
+
+</html>
